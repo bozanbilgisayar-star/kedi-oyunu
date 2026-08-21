@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🐱 Beni Seviyor musun?</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #ADD8F7;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.oyun {
+    width: 90%;
+    max-width: 600px;
+    background: rgba(255,255,255,0.35);
+    border-radius: 35px;
+    padding: 30px 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    text-shadow: 2px 3px #78A9D4;
+}
+
+.kedi {
+    font-size: 130px;
+}
+
+.mesaj {
+    background: white;
+    color: #45699C;
+    border-radius: 25px;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    border-radius: 20px;
+    padding: 16px 25px;
+    margin: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.sev {
+    background: #FFD1DF;
+    color: #B23A63;
+}
+
+.sevme {
+    background: #DCEEFF;
+    color: #45699C;
+}
+
+.sayac {
+    color: #45699C;
+    font-weight: bold;
+}
+
+.kalp {
+    font-size: 30px;
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="oyun">
+
+<h1 id="baslik">Beni seviyor musun? 💙</h1>
+
+<div class="kedi" id="kedi">🐱</div>
+
+<div class="mesaj" id="mesaj">
+Beni seviyorsun, değil mi? 🥺💙
+</div>
+
+<button class="sev" onclick="seviyorum()">
+💗 SEVİYORUM
+</button>
+
+<button class="sevme" onclick="sevmiyorum()">
+💙 SEVMİYORUM
+</button>
+
+<div class="sayac" id="sayac">
+Israr seviyesi: 0 😼
+</div>
+
+<div class="kalp" id="kalpler">
+♡ ♡ ♡
+</div>
+
+</div>
+
+<script>
+
+let israr = 0;
+
+function seviyorum() {
+
+    document.getElementById("baslik").innerHTML =
+    "BİLİYORDUMMM! 💗";
+
+    document.getElementById("kedi").innerHTML =
+    "😻";
+
+    document.getElementById("mesaj").innerHTML =
+    "AAAAA! Beni seviyormuşsun! 🥹💗";
+
+    document.getElementById("sayac").innerHTML =
+    "Israr seviyesi: SONSUZ AŞK 💗";
+
+    document.getElementById("kalpler").innerHTML =
+    "💗 💙 💗 💙 💗";
+
+    setTimeout(function() {
+
+        document.getElementById("baslik").innerHTML =
+        "AFFERRİNNN! 🥹💙";
+
+        document.getElementById("kedi").innerHTML =
+        "😎🐱";
+
+        document.getElementById("mesaj").innerHTML =
+        "GEL OLİMPİYATTA ÇEKİRDEK KOLA YAPALIMMM 🥤🌻";
+
+        document.getElementById("kalpler").innerHTML =
+        "🌻 🥤 💙 🌻 🥤";
+
+    }, 1500);
+}
+
+
+function sevmiyorum() {
+
+    israr++;
+
+    document.getElementById("sayac").innerHTML =
+    "Israr seviyesi: " + israr + " 😼";
+
+    if (israr == 1) {
+
+        document.getElementById("mesaj").innerHTML =
+        "Hmm... yanlış butona bastın galiba? 🥺";
+
+    } else if (israr == 2) {
+
+        document.getElementById("mesaj").innerHTML =
+        "Bir daha düşün... BENCE SEVİYORSUN! 💗";
+
+    } else if (israr == 3) {
+
+        document.getElementById("mesaj").innerHTML =
+        "O buton çalışmıyor olabilir... 😭🐱";
+
+    } else if (israr == 4) {
+
+        document.getElementById("mesaj").innerHTML =
+        "SEVİYORSUN. Lütfen doğru cevabı seç. 😌💙";
+
+    } else if (israr == 5) {
+
+        document.getElementById("mesaj").innerHTML =
+        "Ben kararımı verdim: BENİ SEVİYORSUN! 😼💗";
+
+    } else if (israr == 6) {
+
+        document.getElementById("mesaj").innerHTML =
+        "HÂLÂ MI SEVMİYORSUN?! 😭😭😭";
+
+    } else {
+
+        document.getElementById("baslik").innerHTML =
+        "SEVİYORSUN SEVİYORSUN! 💙";
+
+        document.getElementById("kedi").innerHTML =
+        "😼";
+
+        document.getElementById("mesaj").innerHTML =
+        "Bu oyundan kaçış yok 😭💗 Doğru cevap SEVİYORUM!";
+
+    }
+}
+
+</script>
+
+</body>
+</html>
